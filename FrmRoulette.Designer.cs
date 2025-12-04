@@ -273,7 +273,7 @@
             btnBidLow.Name = "btnBidLow";
             btnBidLow.Size = new Size(124, 82);
             btnBidLow.TabIndex = 1;
-            btnBidLow.Text = "1 to 18";
+            btnBidLow.Text = "LOW";
             btnBidLow.UseVisualStyleBackColor = false;
             // 
             // btnBid2nd12
@@ -826,7 +826,7 @@
             btnBidHigh.Name = "btnBidHigh";
             btnBidHigh.Size = new Size(124, 82);
             btnBidHigh.TabIndex = 1;
-            btnBidHigh.Text = "19 to 36";
+            btnBidHigh.Text = "HIGH";
             btnBidHigh.UseVisualStyleBackColor = false;
             // 
             // btnBidNum34
@@ -854,7 +854,7 @@
             btnBid3rd2to1.Name = "btnBid3rd2to1";
             btnBid3rd2to1.Size = new Size(71, 82);
             btnBid3rd2to1.TabIndex = 1;
-            btnBid3rd2to1.Text = "2 to 1";
+            btnBid3rd2to1.Text = "1ˢᵗ col";
             btnBid3rd2to1.UseVisualStyleBackColor = false;
             // 
             // btnBid2nd2to1
@@ -868,7 +868,7 @@
             btnBid2nd2to1.Name = "btnBid2nd2to1";
             btnBid2nd2to1.Size = new Size(71, 82);
             btnBid2nd2to1.TabIndex = 1;
-            btnBid2nd2to1.Text = "2 to 1";
+            btnBid2nd2to1.Text = "2ⁿᵈ col";
             btnBid2nd2to1.UseVisualStyleBackColor = false;
             // 
             // btnBid1st2to1
@@ -882,7 +882,7 @@
             btnBid1st2to1.Name = "btnBid1st2to1";
             btnBid1st2to1.Size = new Size(71, 82);
             btnBid1st2to1.TabIndex = 1;
-            btnBid1st2to1.Text = "2 to 1";
+            btnBid1st2to1.Text = "3ʳᵈ col";
             btnBid1st2to1.UseVisualStyleBackColor = false;
             // 
             // pictureBox1

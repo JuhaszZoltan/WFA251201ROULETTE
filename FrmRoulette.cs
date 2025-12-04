@@ -51,10 +51,7 @@ public partial class FrmRoulette : Form
 
         foreach (var ctrl in tlpBidGrid.Controls)
         {
-            if (ctrl is Button && int.TryParse((ctrl as Button).Text, out int _))
-            {
-                (ctrl as Button).Click += BidButtonClick;
-            }
+            if (ctrl is Button) (ctrl as Button).Click += BidButtonClick;
         }
 
         lblSelectedBid.TextChanged += LblSelectedBidTextChanged;
@@ -64,21 +61,50 @@ public partial class FrmRoulette : Form
 
     private void BtnSetBidClick(object? sender, EventArgs e)
     {
+        string labelColor = "GREEN";
+        if (lblSelectedBid.BackColor == Color.Black) labelColor = "BLACK";
+        if (lblSelectedBid.BackColor == Color.Red) labelColor = "RED";
+
         if (int.TryParse(lblSelectedBid.Text, out int _))
         {
+
+
+
             currentBids.Add(new()
             {
                 RouletteNumber = Wheel.SingleOrDefault(rn => rn.Number == int.Parse(lblSelectedBid.Text)),
+                BidLabel = $"{labelColor} {lblSelectedBid.Text} ->>> [{(int)nudCurrentBid.Value} HUF] (x36)",
                 WinMultiplier = 36f,
+                BidCredit = (int)nudCurrentBid.Value,
+            });
+
+        }
+        else if (int.TryParse($"{lblSelectedBid.Text[0]}", out int _))
+        {
+            currentBids.Add(new()
+            {
+                RouletteNumber = null,
+                BidLabel = $"{lblSelectedBid.Text} ->>> [{(int)nudCurrentBid.Value} HUF] (x3)",
+                WinMultiplier = 3,
+                BidCredit = (int)nudCurrentBid.Value,
+            });
+        }
+        else
+        {
+            currentBids.Add(new()
+            {
+                RouletteNumber = null,
+                BidLabel = $"{lblSelectedBid.Text} ->>> [{(int)nudCurrentBid.Value} HUF] (x2)",
+                WinMultiplier = 2,
                 BidCredit = (int)nudCurrentBid.Value,
             });
         }
 
-        Bid clb = currentBids.Last();
-        rtbCurrentBids.Text += $"{clb.RouletteNumber.Color} {clb.RouletteNumber.Number} {clb.BidCredit} (x{clb.WinMultiplier:0})";
+        rtbCurrentBids.Text += $"{currentBids[^1].BidLabel}\n";
 
         lblSelectedBid.ForeColor = Color.DarkGray;
         lblSelectedBid.BackColor = Color.White;
+        nudCurrentBid.Value = 150;
         lblSelectedBid.Text = "no selection";
     }
 
