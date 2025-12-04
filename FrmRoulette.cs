@@ -43,8 +43,57 @@ public partial class FrmRoulette : Form
         new() { Number = 36, Color = "Red"}];
     #endregion
 
+    List<Bid> currentBids = [];
+
     public FrmRoulette()
     {
         InitializeComponent();
+
+        foreach (var ctrl in tlpBidGrid.Controls)
+        {
+            if (ctrl is Button && int.TryParse((ctrl as Button).Text, out int _))
+            {
+                (ctrl as Button).Click += BidButtonClick;
+            }
+        }
+
+        lblSelectedBid.TextChanged += LblSelectedBidTextChanged;
+
+        btnSetBid.Click += BtnSetBidClick;
+    }
+
+    private void BtnSetBidClick(object? sender, EventArgs e)
+    {
+        if (int.TryParse(lblSelectedBid.Text, out int _))
+        {
+            currentBids.Add(new()
+            {
+                RouletteNumber = Wheel.SingleOrDefault(rn => rn.Number == int.Parse(lblSelectedBid.Text)),
+                WinMultiplier = 36f,
+                BidCredit = (int)nudCurrentBid.Value,
+            });
+        }
+
+        Bid clb = currentBids.Last();
+        rtbCurrentBids.Text += $"{clb.RouletteNumber.Color} {clb.RouletteNumber.Number} {clb.BidCredit} (x{clb.WinMultiplier:0})";
+
+        lblSelectedBid.ForeColor = Color.DarkGray;
+        lblSelectedBid.BackColor = Color.White;
+        lblSelectedBid.Text = "no selection";
+    }
+
+    private void LblSelectedBidTextChanged(object? sender, EventArgs e)
+    {
+        btnSetBid.Enabled = lblSelectedBid.Text != "no selection";
+        nudCurrentBid.Enabled = lblSelectedBid.Text != "no selection";
+    }
+
+    private void BidButtonClick(object? sender, EventArgs e)
+    {
+        Button selectedBidButton = sender as Button;
+
+        lblSelectedBid.BackColor = selectedBidButton.BackColor;
+        lblSelectedBid.ForeColor = selectedBidButton.ForeColor;
+        lblSelectedBid.Text = selectedBidButton.Text;
     }
 }

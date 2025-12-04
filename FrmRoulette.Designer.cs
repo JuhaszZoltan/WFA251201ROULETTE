@@ -29,19 +29,17 @@
         private void InitializeComponent()
         {
             tableLayoutPanel1 = new TableLayoutPanel();
-            tableLayoutPanel2 = new TableLayoutPanel();
+            tlpBidGrid = new TableLayoutPanel();
             btnBidNum03 = new Button();
             btnBidNum06 = new Button();
             btnBidNum09 = new Button();
-            button6 = new Button();
             btnBidNum00 = new Button();
-            button14 = new Button();
-            button15 = new Button();
-            button16 = new Button();
-            button17 = new Button();
-            button18 = new Button();
-            button19 = new Button();
-            pictureBox1 = new PictureBox();
+            btnBid1st12 = new Button();
+            btnBidLow = new Button();
+            btnBid2nd12 = new Button();
+            btnBidRed = new Button();
+            btnBid3rd12 = new Button();
+            btnBidOdd = new Button();
             btnBidNum05 = new Button();
             btnBidNum01 = new Button();
             btnBidNum07 = new Button();
@@ -51,38 +49,50 @@
             btnBidNum10 = new Button();
             btnBidNum11 = new Button();
             btnBidNum12 = new Button();
-            button7 = new Button();
-            button8 = new Button();
-            button29 = new Button();
-            button30 = new Button();
-            button32 = new Button();
-            button9 = new Button();
-            button28 = new Button();
-            button31 = new Button();
-            button33 = new Button();
-            button34 = new Button();
-            button35 = new Button();
-            button36 = new Button();
-            button37 = new Button();
-            button38 = new Button();
-            button39 = new Button();
-            button40 = new Button();
-            button10 = new Button();
-            button11 = new Button();
-            button12 = new Button();
-            button13 = new Button();
-            button41 = new Button();
-            button42 = new Button();
-            button43 = new Button();
-            button44 = new Button();
-            button45 = new Button();
-            button46 = new Button();
-            button47 = new Button();
-            button48 = new Button();
-            button49 = new Button();
+            btnBidNum13 = new Button();
+            btnBidNum15 = new Button();
+            btnBidNum17 = new Button();
+            btnBidNum14 = new Button();
+            btnBidNum18 = new Button();
+            btnBidNum16 = new Button();
+            btnBidNum21 = new Button();
+            btnBidNum20 = new Button();
+            btnBidNum19 = new Button();
+            btnBidNum22 = new Button();
+            btnBidNum23 = new Button();
+            btnBidNum24 = new Button();
+            btnBidNum27 = new Button();
+            btnBidNum30 = new Button();
+            btnBidNum36 = new Button();
+            btnBidNum33 = new Button();
+            btnBidNum32 = new Button();
+            btnBidNum25 = new Button();
+            btnBidNum26 = new Button();
+            btnBidNum29 = new Button();
+            btnBidNum28 = new Button();
+            btnBidNum31 = new Button();
+            btnBidNum35 = new Button();
+            btnBidEven = new Button();
+            btnBidBlack = new Button();
+            btnBidHigh = new Button();
+            btnBidNum34 = new Button();
+            btnBid3rd2to1 = new Button();
+            btnBid2nd2to1 = new Button();
+            btnBid1st2to1 = new Button();
+            pictureBox1 = new PictureBox();
+            panel1 = new Panel();
+            nudCurrentBid = new NumericUpDown();
+            rtbCurrentBids = new RichTextBox();
+            button2 = new Button();
+            btnSetBid = new Button();
+            label2 = new Label();
+            lblSelectedBid = new Label();
+            label1 = new Label();
             tableLayoutPanel1.SuspendLayout();
-            tableLayoutPanel2.SuspendLayout();
+            tlpBidGrid.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)nudCurrentBid).BeginInit();
             SuspendLayout();
             // 
             // tableLayoutPanel1
@@ -90,8 +100,9 @@
             tableLayoutPanel1.ColumnCount = 2;
             tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 20F));
             tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 80F));
-            tableLayoutPanel1.Controls.Add(tableLayoutPanel2, 1, 1);
+            tableLayoutPanel1.Controls.Add(tlpBidGrid, 1, 1);
             tableLayoutPanel1.Controls.Add(pictureBox1, 0, 0);
+            tableLayoutPanel1.Controls.Add(panel1, 1, 0);
             tableLayoutPanel1.Location = new Point(12, 12);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
             tableLayoutPanel1.RowCount = 2;
@@ -100,83 +111,83 @@
             tableLayoutPanel1.Size = new Size(1160, 637);
             tableLayoutPanel1.TabIndex = 0;
             // 
-            // tableLayoutPanel2
+            // tlpBidGrid
             // 
-            tableLayoutPanel2.ColumnCount = 14;
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
-            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 20F));
-            tableLayoutPanel2.Controls.Add(btnBidNum03, 1, 0);
-            tableLayoutPanel2.Controls.Add(btnBidNum06, 2, 0);
-            tableLayoutPanel2.Controls.Add(btnBidNum09, 3, 0);
-            tableLayoutPanel2.Controls.Add(btnBidNum00, 0, 0);
-            tableLayoutPanel2.Controls.Add(button14, 1, 3);
-            tableLayoutPanel2.Controls.Add(button15, 1, 4);
-            tableLayoutPanel2.Controls.Add(button16, 5, 3);
-            tableLayoutPanel2.Controls.Add(button17, 5, 4);
-            tableLayoutPanel2.Controls.Add(button18, 9, 3);
-            tableLayoutPanel2.Controls.Add(button19, 9, 4);
-            tableLayoutPanel2.Controls.Add(btnBidNum05, 2, 1);
-            tableLayoutPanel2.Controls.Add(btnBidNum01, 1, 2);
-            tableLayoutPanel2.Controls.Add(btnBidNum07, 3, 2);
-            tableLayoutPanel2.Controls.Add(btnBidNum02, 1, 1);
-            tableLayoutPanel2.Controls.Add(btnBidNum08, 3, 1);
-            tableLayoutPanel2.Controls.Add(btnBidNum04, 2, 2);
-            tableLayoutPanel2.Controls.Add(btnBidNum10, 4, 2);
-            tableLayoutPanel2.Controls.Add(btnBidNum11, 4, 1);
-            tableLayoutPanel2.Controls.Add(btnBidNum12, 4, 0);
-            tableLayoutPanel2.Controls.Add(button6, 5, 2);
-            tableLayoutPanel2.Controls.Add(button7, 5, 0);
-            tableLayoutPanel2.Controls.Add(button8, 6, 1);
-            tableLayoutPanel2.Controls.Add(button29, 5, 1);
-            tableLayoutPanel2.Controls.Add(button30, 6, 0);
-            tableLayoutPanel2.Controls.Add(button32, 6, 2);
-            tableLayoutPanel2.Controls.Add(button9, 7, 0);
-            tableLayoutPanel2.Controls.Add(button28, 7, 1);
-            tableLayoutPanel2.Controls.Add(button31, 7, 2);
-            tableLayoutPanel2.Controls.Add(button33, 8, 2);
-            tableLayoutPanel2.Controls.Add(button34, 8, 1);
-            tableLayoutPanel2.Controls.Add(button35, 8, 0);
-            tableLayoutPanel2.Controls.Add(button36, 9, 0);
-            tableLayoutPanel2.Controls.Add(button37, 10, 0);
-            tableLayoutPanel2.Controls.Add(button38, 12, 0);
-            tableLayoutPanel2.Controls.Add(button39, 11, 0);
-            tableLayoutPanel2.Controls.Add(button40, 11, 1);
-            tableLayoutPanel2.Controls.Add(button11, 9, 2);
-            tableLayoutPanel2.Controls.Add(button12, 9, 1);
-            tableLayoutPanel2.Controls.Add(button13, 10, 1);
-            tableLayoutPanel2.Controls.Add(button41, 10, 2);
-            tableLayoutPanel2.Controls.Add(button42, 11, 2);
-            tableLayoutPanel2.Controls.Add(button43, 12, 1);
-            tableLayoutPanel2.Controls.Add(button44, 3, 4);
-            tableLayoutPanel2.Controls.Add(button45, 7, 4);
-            tableLayoutPanel2.Controls.Add(button46, 11, 4);
-            tableLayoutPanel2.Controls.Add(button10, 12, 2);
-            tableLayoutPanel2.Controls.Add(button47, 13, 0);
-            tableLayoutPanel2.Controls.Add(button48, 13, 1);
-            tableLayoutPanel2.Controls.Add(button49, 13, 2);
-            tableLayoutPanel2.Location = new Point(235, 194);
-            tableLayoutPanel2.Name = "tableLayoutPanel2";
-            tableLayoutPanel2.RowCount = 5;
-            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
-            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
-            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
-            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
-            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
-            tableLayoutPanel2.Size = new Size(922, 440);
-            tableLayoutPanel2.TabIndex = 0;
+            tlpBidGrid.ColumnCount = 14;
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 7.142857F));
+            tlpBidGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 20F));
+            tlpBidGrid.Controls.Add(btnBidNum03, 1, 0);
+            tlpBidGrid.Controls.Add(btnBidNum06, 2, 0);
+            tlpBidGrid.Controls.Add(btnBidNum09, 3, 0);
+            tlpBidGrid.Controls.Add(btnBidNum00, 0, 0);
+            tlpBidGrid.Controls.Add(btnBid1st12, 1, 3);
+            tlpBidGrid.Controls.Add(btnBidLow, 1, 4);
+            tlpBidGrid.Controls.Add(btnBid2nd12, 5, 3);
+            tlpBidGrid.Controls.Add(btnBidRed, 5, 4);
+            tlpBidGrid.Controls.Add(btnBid3rd12, 9, 3);
+            tlpBidGrid.Controls.Add(btnBidOdd, 9, 4);
+            tlpBidGrid.Controls.Add(btnBidNum05, 2, 1);
+            tlpBidGrid.Controls.Add(btnBidNum01, 1, 2);
+            tlpBidGrid.Controls.Add(btnBidNum07, 3, 2);
+            tlpBidGrid.Controls.Add(btnBidNum02, 1, 1);
+            tlpBidGrid.Controls.Add(btnBidNum08, 3, 1);
+            tlpBidGrid.Controls.Add(btnBidNum04, 2, 2);
+            tlpBidGrid.Controls.Add(btnBidNum10, 4, 2);
+            tlpBidGrid.Controls.Add(btnBidNum11, 4, 1);
+            tlpBidGrid.Controls.Add(btnBidNum12, 4, 0);
+            tlpBidGrid.Controls.Add(btnBidNum13, 5, 2);
+            tlpBidGrid.Controls.Add(btnBidNum15, 5, 0);
+            tlpBidGrid.Controls.Add(btnBidNum17, 6, 1);
+            tlpBidGrid.Controls.Add(btnBidNum14, 5, 1);
+            tlpBidGrid.Controls.Add(btnBidNum18, 6, 0);
+            tlpBidGrid.Controls.Add(btnBidNum16, 6, 2);
+            tlpBidGrid.Controls.Add(btnBidNum21, 7, 0);
+            tlpBidGrid.Controls.Add(btnBidNum20, 7, 1);
+            tlpBidGrid.Controls.Add(btnBidNum19, 7, 2);
+            tlpBidGrid.Controls.Add(btnBidNum22, 8, 2);
+            tlpBidGrid.Controls.Add(btnBidNum23, 8, 1);
+            tlpBidGrid.Controls.Add(btnBidNum24, 8, 0);
+            tlpBidGrid.Controls.Add(btnBidNum27, 9, 0);
+            tlpBidGrid.Controls.Add(btnBidNum30, 10, 0);
+            tlpBidGrid.Controls.Add(btnBidNum36, 12, 0);
+            tlpBidGrid.Controls.Add(btnBidNum33, 11, 0);
+            tlpBidGrid.Controls.Add(btnBidNum32, 11, 1);
+            tlpBidGrid.Controls.Add(btnBidNum25, 9, 2);
+            tlpBidGrid.Controls.Add(btnBidNum26, 9, 1);
+            tlpBidGrid.Controls.Add(btnBidNum29, 10, 1);
+            tlpBidGrid.Controls.Add(btnBidNum28, 10, 2);
+            tlpBidGrid.Controls.Add(btnBidNum31, 11, 2);
+            tlpBidGrid.Controls.Add(btnBidNum35, 12, 1);
+            tlpBidGrid.Controls.Add(btnBidEven, 3, 4);
+            tlpBidGrid.Controls.Add(btnBidBlack, 7, 4);
+            tlpBidGrid.Controls.Add(btnBidHigh, 11, 4);
+            tlpBidGrid.Controls.Add(btnBidNum34, 12, 2);
+            tlpBidGrid.Controls.Add(btnBid3rd2to1, 13, 0);
+            tlpBidGrid.Controls.Add(btnBid2nd2to1, 13, 1);
+            tlpBidGrid.Controls.Add(btnBid1st2to1, 13, 2);
+            tlpBidGrid.Location = new Point(235, 194);
+            tlpBidGrid.Name = "tlpBidGrid";
+            tlpBidGrid.RowCount = 5;
+            tlpBidGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tlpBidGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tlpBidGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tlpBidGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tlpBidGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tlpBidGrid.Size = new Size(922, 440);
+            tlpBidGrid.TabIndex = 0;
             // 
             // btnBidNum03
             // 
@@ -220,20 +231,6 @@
             btnBidNum09.Text = "9";
             btnBidNum09.UseVisualStyleBackColor = false;
             // 
-            // button6
-            // 
-            button6.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button6.AutoSize = true;
-            button6.BackColor = Color.Black;
-            button6.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button6.ForeColor = Color.White;
-            button6.Location = new Point(328, 179);
-            button6.Name = "button6";
-            button6.Size = new Size(59, 82);
-            button6.TabIndex = 1;
-            button6.Text = "13";
-            button6.UseVisualStyleBackColor = false;
-            // 
             // btnBidNum00
             // 
             btnBidNum00.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
@@ -243,109 +240,101 @@
             btnBidNum00.ForeColor = Color.White;
             btnBidNum00.Location = new Point(3, 3);
             btnBidNum00.Name = "btnBidNum00";
-            tableLayoutPanel2.SetRowSpan(btnBidNum00, 3);
+            tlpBidGrid.SetRowSpan(btnBidNum00, 3);
             btnBidNum00.Size = new Size(59, 258);
             btnBidNum00.TabIndex = 1;
             btnBidNum00.Text = "0";
             btnBidNum00.UseVisualStyleBackColor = false;
             // 
-            // button14
+            // btnBid1st12
             // 
-            button14.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button14.AutoSize = true;
-            button14.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button14, 4);
-            button14.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button14.ForeColor = Color.White;
-            button14.Location = new Point(68, 267);
-            button14.Name = "button14";
-            button14.Size = new Size(254, 82);
-            button14.TabIndex = 1;
-            button14.Text = "1ˢᵗ 12";
-            button14.UseVisualStyleBackColor = false;
+            btnBid1st12.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBid1st12.AutoSize = true;
+            btnBid1st12.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBid1st12, 4);
+            btnBid1st12.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBid1st12.ForeColor = Color.White;
+            btnBid1st12.Location = new Point(68, 267);
+            btnBid1st12.Name = "btnBid1st12";
+            btnBid1st12.Size = new Size(254, 82);
+            btnBid1st12.TabIndex = 1;
+            btnBid1st12.Text = "1ˢᵗ 12";
+            btnBid1st12.UseVisualStyleBackColor = false;
             // 
-            // button15
+            // btnBidLow
             // 
-            button15.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button15.AutoSize = true;
-            button15.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button15, 2);
-            button15.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button15.ForeColor = Color.White;
-            button15.Location = new Point(68, 355);
-            button15.Name = "button15";
-            button15.Size = new Size(124, 82);
-            button15.TabIndex = 1;
-            button15.Text = "1 to 18";
-            button15.UseVisualStyleBackColor = false;
+            btnBidLow.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidLow.AutoSize = true;
+            btnBidLow.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBidLow, 2);
+            btnBidLow.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidLow.ForeColor = Color.White;
+            btnBidLow.Location = new Point(68, 355);
+            btnBidLow.Name = "btnBidLow";
+            btnBidLow.Size = new Size(124, 82);
+            btnBidLow.TabIndex = 1;
+            btnBidLow.Text = "1 to 18";
+            btnBidLow.UseVisualStyleBackColor = false;
             // 
-            // button16
+            // btnBid2nd12
             // 
-            button16.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button16.AutoSize = true;
-            button16.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button16, 4);
-            button16.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button16.ForeColor = Color.White;
-            button16.Location = new Point(328, 267);
-            button16.Name = "button16";
-            button16.Size = new Size(254, 82);
-            button16.TabIndex = 1;
-            button16.Text = "2ⁿᵈ 12";
-            button16.UseVisualStyleBackColor = false;
+            btnBid2nd12.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBid2nd12.AutoSize = true;
+            btnBid2nd12.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBid2nd12, 4);
+            btnBid2nd12.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBid2nd12.ForeColor = Color.White;
+            btnBid2nd12.Location = new Point(328, 267);
+            btnBid2nd12.Name = "btnBid2nd12";
+            btnBid2nd12.Size = new Size(254, 82);
+            btnBid2nd12.TabIndex = 1;
+            btnBid2nd12.Text = "2ⁿᵈ 12";
+            btnBid2nd12.UseVisualStyleBackColor = false;
             // 
-            // button17
+            // btnBidRed
             // 
-            button17.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button17.AutoSize = true;
-            button17.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button17, 2);
-            button17.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button17.ForeColor = Color.Red;
-            button17.Location = new Point(328, 355);
-            button17.Name = "button17";
-            button17.Size = new Size(124, 82);
-            button17.TabIndex = 1;
-            button17.Text = "RED";
-            button17.UseVisualStyleBackColor = false;
+            btnBidRed.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidRed.AutoSize = true;
+            btnBidRed.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBidRed, 2);
+            btnBidRed.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidRed.ForeColor = Color.Red;
+            btnBidRed.Location = new Point(328, 355);
+            btnBidRed.Name = "btnBidRed";
+            btnBidRed.Size = new Size(124, 82);
+            btnBidRed.TabIndex = 1;
+            btnBidRed.Text = "RED";
+            btnBidRed.UseVisualStyleBackColor = false;
             // 
-            // button18
+            // btnBid3rd12
             // 
-            button18.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button18.AutoSize = true;
-            button18.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button18, 4);
-            button18.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button18.ForeColor = Color.White;
-            button18.Location = new Point(588, 267);
-            button18.Name = "button18";
-            button18.Size = new Size(254, 82);
-            button18.TabIndex = 1;
-            button18.Text = "3ʳᵈ 12";
-            button18.UseVisualStyleBackColor = false;
+            btnBid3rd12.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBid3rd12.AutoSize = true;
+            btnBid3rd12.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBid3rd12, 4);
+            btnBid3rd12.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBid3rd12.ForeColor = Color.White;
+            btnBid3rd12.Location = new Point(588, 267);
+            btnBid3rd12.Name = "btnBid3rd12";
+            btnBid3rd12.Size = new Size(254, 82);
+            btnBid3rd12.TabIndex = 1;
+            btnBid3rd12.Text = "3ʳᵈ 12";
+            btnBid3rd12.UseVisualStyleBackColor = false;
             // 
-            // button19
+            // btnBidOdd
             // 
-            button19.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button19.AutoSize = true;
-            button19.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button19, 2);
-            button19.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button19.ForeColor = Color.White;
-            button19.Location = new Point(588, 355);
-            button19.Name = "button19";
-            button19.Size = new Size(124, 82);
-            button19.TabIndex = 1;
-            button19.Text = "ODD";
-            button19.UseVisualStyleBackColor = false;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.Location = new Point(3, 3);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(226, 185);
-            pictureBox1.TabIndex = 1;
-            pictureBox1.TabStop = false;
+            btnBidOdd.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidOdd.AutoSize = true;
+            btnBidOdd.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBidOdd, 2);
+            btnBidOdd.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidOdd.ForeColor = Color.White;
+            btnBidOdd.Location = new Point(588, 355);
+            btnBidOdd.Name = "btnBidOdd";
+            btnBidOdd.Size = new Size(124, 82);
+            btnBidOdd.TabIndex = 1;
+            btnBidOdd.Text = "ODD";
+            btnBidOdd.UseVisualStyleBackColor = false;
             // 
             // btnBidNum05
             // 
@@ -473,414 +462,533 @@
             btnBidNum12.Text = "12";
             btnBidNum12.UseVisualStyleBackColor = false;
             // 
-            // button7
+            // btnBidNum13
             // 
-            button7.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button7.AutoSize = true;
-            button7.BackColor = Color.Black;
-            button7.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button7.ForeColor = Color.White;
-            button7.Location = new Point(328, 3);
-            button7.Name = "button7";
-            button7.Size = new Size(59, 82);
-            button7.TabIndex = 1;
-            button7.Text = "15";
-            button7.UseVisualStyleBackColor = false;
+            btnBidNum13.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum13.AutoSize = true;
+            btnBidNum13.BackColor = Color.Black;
+            btnBidNum13.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum13.ForeColor = Color.White;
+            btnBidNum13.Location = new Point(328, 179);
+            btnBidNum13.Name = "btnBidNum13";
+            btnBidNum13.Size = new Size(59, 82);
+            btnBidNum13.TabIndex = 1;
+            btnBidNum13.Text = "13";
+            btnBidNum13.UseVisualStyleBackColor = false;
             // 
-            // button8
+            // btnBidNum15
             // 
-            button8.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button8.AutoSize = true;
-            button8.BackColor = Color.Black;
-            button8.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button8.ForeColor = Color.White;
-            button8.Location = new Point(393, 91);
-            button8.Name = "button8";
-            button8.Size = new Size(59, 82);
-            button8.TabIndex = 1;
-            button8.Text = "17";
-            button8.UseVisualStyleBackColor = false;
+            btnBidNum15.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum15.AutoSize = true;
+            btnBidNum15.BackColor = Color.Black;
+            btnBidNum15.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum15.ForeColor = Color.White;
+            btnBidNum15.Location = new Point(328, 3);
+            btnBidNum15.Name = "btnBidNum15";
+            btnBidNum15.Size = new Size(59, 82);
+            btnBidNum15.TabIndex = 1;
+            btnBidNum15.Text = "15";
+            btnBidNum15.UseVisualStyleBackColor = false;
             // 
-            // button29
+            // btnBidNum17
             // 
-            button29.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button29.AutoSize = true;
-            button29.BackColor = Color.Red;
-            button29.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button29.ForeColor = Color.White;
-            button29.Location = new Point(328, 91);
-            button29.Name = "button29";
-            button29.Size = new Size(59, 82);
-            button29.TabIndex = 1;
-            button29.Text = "14";
-            button29.UseVisualStyleBackColor = false;
+            btnBidNum17.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum17.AutoSize = true;
+            btnBidNum17.BackColor = Color.Black;
+            btnBidNum17.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum17.ForeColor = Color.White;
+            btnBidNum17.Location = new Point(393, 91);
+            btnBidNum17.Name = "btnBidNum17";
+            btnBidNum17.Size = new Size(59, 82);
+            btnBidNum17.TabIndex = 1;
+            btnBidNum17.Text = "17";
+            btnBidNum17.UseVisualStyleBackColor = false;
             // 
-            // button30
+            // btnBidNum14
             // 
-            button30.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button30.AutoSize = true;
-            button30.BackColor = Color.Red;
-            button30.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button30.ForeColor = Color.White;
-            button30.Location = new Point(393, 3);
-            button30.Name = "button30";
-            button30.Size = new Size(59, 82);
-            button30.TabIndex = 1;
-            button30.Text = "18";
-            button30.UseVisualStyleBackColor = false;
+            btnBidNum14.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum14.AutoSize = true;
+            btnBidNum14.BackColor = Color.Red;
+            btnBidNum14.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum14.ForeColor = Color.White;
+            btnBidNum14.Location = new Point(328, 91);
+            btnBidNum14.Name = "btnBidNum14";
+            btnBidNum14.Size = new Size(59, 82);
+            btnBidNum14.TabIndex = 1;
+            btnBidNum14.Text = "14";
+            btnBidNum14.UseVisualStyleBackColor = false;
             // 
-            // button32
+            // btnBidNum18
             // 
-            button32.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button32.AutoSize = true;
-            button32.BackColor = Color.Red;
-            button32.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button32.ForeColor = Color.White;
-            button32.Location = new Point(393, 179);
-            button32.Name = "button32";
-            button32.Size = new Size(59, 82);
-            button32.TabIndex = 1;
-            button32.Text = "16";
-            button32.UseVisualStyleBackColor = false;
+            btnBidNum18.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum18.AutoSize = true;
+            btnBidNum18.BackColor = Color.Red;
+            btnBidNum18.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum18.ForeColor = Color.White;
+            btnBidNum18.Location = new Point(393, 3);
+            btnBidNum18.Name = "btnBidNum18";
+            btnBidNum18.Size = new Size(59, 82);
+            btnBidNum18.TabIndex = 1;
+            btnBidNum18.Text = "18";
+            btnBidNum18.UseVisualStyleBackColor = false;
             // 
-            // button9
+            // btnBidNum16
             // 
-            button9.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button9.AutoSize = true;
-            button9.BackColor = Color.Red;
-            button9.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button9.ForeColor = Color.White;
-            button9.Location = new Point(458, 3);
-            button9.Name = "button9";
-            button9.Size = new Size(59, 82);
-            button9.TabIndex = 1;
-            button9.Text = "21";
-            button9.UseVisualStyleBackColor = false;
+            btnBidNum16.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum16.AutoSize = true;
+            btnBidNum16.BackColor = Color.Red;
+            btnBidNum16.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum16.ForeColor = Color.White;
+            btnBidNum16.Location = new Point(393, 179);
+            btnBidNum16.Name = "btnBidNum16";
+            btnBidNum16.Size = new Size(59, 82);
+            btnBidNum16.TabIndex = 1;
+            btnBidNum16.Text = "16";
+            btnBidNum16.UseVisualStyleBackColor = false;
             // 
-            // button28
+            // btnBidNum21
             // 
-            button28.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button28.AutoSize = true;
-            button28.BackColor = Color.Black;
-            button28.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button28.ForeColor = Color.White;
-            button28.Location = new Point(458, 91);
-            button28.Name = "button28";
-            button28.Size = new Size(59, 82);
-            button28.TabIndex = 1;
-            button28.Text = "20";
-            button28.UseVisualStyleBackColor = false;
+            btnBidNum21.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum21.AutoSize = true;
+            btnBidNum21.BackColor = Color.Red;
+            btnBidNum21.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum21.ForeColor = Color.White;
+            btnBidNum21.Location = new Point(458, 3);
+            btnBidNum21.Name = "btnBidNum21";
+            btnBidNum21.Size = new Size(59, 82);
+            btnBidNum21.TabIndex = 1;
+            btnBidNum21.Text = "21";
+            btnBidNum21.UseVisualStyleBackColor = false;
             // 
-            // button31
+            // btnBidNum20
             // 
-            button31.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button31.AutoSize = true;
-            button31.BackColor = Color.Red;
-            button31.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button31.ForeColor = Color.White;
-            button31.Location = new Point(458, 179);
-            button31.Name = "button31";
-            button31.Size = new Size(59, 82);
-            button31.TabIndex = 1;
-            button31.Text = "19";
-            button31.UseVisualStyleBackColor = false;
+            btnBidNum20.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum20.AutoSize = true;
+            btnBidNum20.BackColor = Color.Black;
+            btnBidNum20.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum20.ForeColor = Color.White;
+            btnBidNum20.Location = new Point(458, 91);
+            btnBidNum20.Name = "btnBidNum20";
+            btnBidNum20.Size = new Size(59, 82);
+            btnBidNum20.TabIndex = 1;
+            btnBidNum20.Text = "20";
+            btnBidNum20.UseVisualStyleBackColor = false;
             // 
-            // button33
+            // btnBidNum19
             // 
-            button33.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button33.AutoSize = true;
-            button33.BackColor = Color.Black;
-            button33.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button33.ForeColor = Color.White;
-            button33.Location = new Point(523, 179);
-            button33.Name = "button33";
-            button33.Size = new Size(59, 82);
-            button33.TabIndex = 1;
-            button33.Text = "22";
-            button33.UseVisualStyleBackColor = false;
+            btnBidNum19.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum19.AutoSize = true;
+            btnBidNum19.BackColor = Color.Red;
+            btnBidNum19.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum19.ForeColor = Color.White;
+            btnBidNum19.Location = new Point(458, 179);
+            btnBidNum19.Name = "btnBidNum19";
+            btnBidNum19.Size = new Size(59, 82);
+            btnBidNum19.TabIndex = 1;
+            btnBidNum19.Text = "19";
+            btnBidNum19.UseVisualStyleBackColor = false;
             // 
-            // button34
+            // btnBidNum22
             // 
-            button34.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button34.AutoSize = true;
-            button34.BackColor = Color.Red;
-            button34.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button34.ForeColor = Color.White;
-            button34.Location = new Point(523, 91);
-            button34.Name = "button34";
-            button34.Size = new Size(59, 82);
-            button34.TabIndex = 1;
-            button34.Text = "23";
-            button34.UseVisualStyleBackColor = false;
+            btnBidNum22.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum22.AutoSize = true;
+            btnBidNum22.BackColor = Color.Black;
+            btnBidNum22.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum22.ForeColor = Color.White;
+            btnBidNum22.Location = new Point(523, 179);
+            btnBidNum22.Name = "btnBidNum22";
+            btnBidNum22.Size = new Size(59, 82);
+            btnBidNum22.TabIndex = 1;
+            btnBidNum22.Text = "22";
+            btnBidNum22.UseVisualStyleBackColor = false;
             // 
-            // button35
+            // btnBidNum23
             // 
-            button35.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button35.AutoSize = true;
-            button35.BackColor = Color.Black;
-            button35.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button35.ForeColor = Color.White;
-            button35.Location = new Point(523, 3);
-            button35.Name = "button35";
-            button35.Size = new Size(59, 82);
-            button35.TabIndex = 1;
-            button35.Text = "24";
-            button35.UseVisualStyleBackColor = false;
+            btnBidNum23.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum23.AutoSize = true;
+            btnBidNum23.BackColor = Color.Red;
+            btnBidNum23.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum23.ForeColor = Color.White;
+            btnBidNum23.Location = new Point(523, 91);
+            btnBidNum23.Name = "btnBidNum23";
+            btnBidNum23.Size = new Size(59, 82);
+            btnBidNum23.TabIndex = 1;
+            btnBidNum23.Text = "23";
+            btnBidNum23.UseVisualStyleBackColor = false;
             // 
-            // button36
+            // btnBidNum24
             // 
-            button36.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button36.AutoSize = true;
-            button36.BackColor = Color.Red;
-            button36.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button36.ForeColor = Color.White;
-            button36.Location = new Point(588, 3);
-            button36.Name = "button36";
-            button36.Size = new Size(59, 82);
-            button36.TabIndex = 1;
-            button36.Text = "27";
-            button36.UseVisualStyleBackColor = false;
+            btnBidNum24.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum24.AutoSize = true;
+            btnBidNum24.BackColor = Color.Black;
+            btnBidNum24.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum24.ForeColor = Color.White;
+            btnBidNum24.Location = new Point(523, 3);
+            btnBidNum24.Name = "btnBidNum24";
+            btnBidNum24.Size = new Size(59, 82);
+            btnBidNum24.TabIndex = 1;
+            btnBidNum24.Text = "24";
+            btnBidNum24.UseVisualStyleBackColor = false;
             // 
-            // button37
+            // btnBidNum27
             // 
-            button37.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button37.AutoSize = true;
-            button37.BackColor = Color.Red;
-            button37.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button37.ForeColor = Color.White;
-            button37.Location = new Point(653, 3);
-            button37.Name = "button37";
-            button37.Size = new Size(59, 82);
-            button37.TabIndex = 1;
-            button37.Text = "30";
-            button37.UseVisualStyleBackColor = false;
+            btnBidNum27.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum27.AutoSize = true;
+            btnBidNum27.BackColor = Color.Red;
+            btnBidNum27.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum27.ForeColor = Color.White;
+            btnBidNum27.Location = new Point(588, 3);
+            btnBidNum27.Name = "btnBidNum27";
+            btnBidNum27.Size = new Size(59, 82);
+            btnBidNum27.TabIndex = 1;
+            btnBidNum27.Text = "27";
+            btnBidNum27.UseVisualStyleBackColor = false;
             // 
-            // button38
+            // btnBidNum30
             // 
-            button38.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button38.AutoSize = true;
-            button38.BackColor = Color.Red;
-            button38.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button38.ForeColor = Color.White;
-            button38.Location = new Point(783, 3);
-            button38.Name = "button38";
-            button38.Size = new Size(59, 82);
-            button38.TabIndex = 1;
-            button38.Text = "36";
-            button38.UseVisualStyleBackColor = false;
+            btnBidNum30.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum30.AutoSize = true;
+            btnBidNum30.BackColor = Color.Red;
+            btnBidNum30.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum30.ForeColor = Color.White;
+            btnBidNum30.Location = new Point(653, 3);
+            btnBidNum30.Name = "btnBidNum30";
+            btnBidNum30.Size = new Size(59, 82);
+            btnBidNum30.TabIndex = 1;
+            btnBidNum30.Text = "30";
+            btnBidNum30.UseVisualStyleBackColor = false;
             // 
-            // button39
+            // btnBidNum36
             // 
-            button39.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button39.AutoSize = true;
-            button39.BackColor = Color.Black;
-            button39.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button39.ForeColor = Color.White;
-            button39.Location = new Point(718, 3);
-            button39.Name = "button39";
-            button39.Size = new Size(59, 82);
-            button39.TabIndex = 1;
-            button39.Text = "33";
-            button39.UseVisualStyleBackColor = false;
+            btnBidNum36.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum36.AutoSize = true;
+            btnBidNum36.BackColor = Color.Red;
+            btnBidNum36.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum36.ForeColor = Color.White;
+            btnBidNum36.Location = new Point(783, 3);
+            btnBidNum36.Name = "btnBidNum36";
+            btnBidNum36.Size = new Size(59, 82);
+            btnBidNum36.TabIndex = 1;
+            btnBidNum36.Text = "36";
+            btnBidNum36.UseVisualStyleBackColor = false;
             // 
-            // button40
+            // btnBidNum33
             // 
-            button40.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button40.AutoSize = true;
-            button40.BackColor = Color.Red;
-            button40.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button40.ForeColor = Color.White;
-            button40.Location = new Point(718, 91);
-            button40.Name = "button40";
-            button40.Size = new Size(59, 82);
-            button40.TabIndex = 1;
-            button40.Text = "32";
-            button40.UseVisualStyleBackColor = false;
+            btnBidNum33.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum33.AutoSize = true;
+            btnBidNum33.BackColor = Color.Black;
+            btnBidNum33.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum33.ForeColor = Color.White;
+            btnBidNum33.Location = new Point(718, 3);
+            btnBidNum33.Name = "btnBidNum33";
+            btnBidNum33.Size = new Size(59, 82);
+            btnBidNum33.TabIndex = 1;
+            btnBidNum33.Text = "33";
+            btnBidNum33.UseVisualStyleBackColor = false;
             // 
-            // button10
+            // btnBidNum32
             // 
-            button10.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button10.AutoSize = true;
-            button10.BackColor = Color.Red;
-            button10.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button10.ForeColor = Color.White;
-            button10.Location = new Point(783, 179);
-            button10.Name = "button10";
-            button10.Size = new Size(59, 82);
-            button10.TabIndex = 1;
-            button10.Text = "34";
-            button10.UseVisualStyleBackColor = false;
+            btnBidNum32.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum32.AutoSize = true;
+            btnBidNum32.BackColor = Color.Red;
+            btnBidNum32.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum32.ForeColor = Color.White;
+            btnBidNum32.Location = new Point(718, 91);
+            btnBidNum32.Name = "btnBidNum32";
+            btnBidNum32.Size = new Size(59, 82);
+            btnBidNum32.TabIndex = 1;
+            btnBidNum32.Text = "32";
+            btnBidNum32.UseVisualStyleBackColor = false;
             // 
-            // button11
+            // btnBidNum25
             // 
-            button11.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button11.AutoSize = true;
-            button11.BackColor = Color.Red;
-            button11.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button11.ForeColor = Color.White;
-            button11.Location = new Point(588, 179);
-            button11.Name = "button11";
-            button11.Size = new Size(59, 82);
-            button11.TabIndex = 1;
-            button11.Text = "25";
-            button11.UseVisualStyleBackColor = false;
+            btnBidNum25.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum25.AutoSize = true;
+            btnBidNum25.BackColor = Color.Red;
+            btnBidNum25.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum25.ForeColor = Color.White;
+            btnBidNum25.Location = new Point(588, 179);
+            btnBidNum25.Name = "btnBidNum25";
+            btnBidNum25.Size = new Size(59, 82);
+            btnBidNum25.TabIndex = 1;
+            btnBidNum25.Text = "25";
+            btnBidNum25.UseVisualStyleBackColor = false;
             // 
-            // button12
+            // btnBidNum26
             // 
-            button12.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button12.AutoSize = true;
-            button12.BackColor = Color.Black;
-            button12.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button12.ForeColor = Color.White;
-            button12.Location = new Point(588, 91);
-            button12.Name = "button12";
-            button12.Size = new Size(59, 82);
-            button12.TabIndex = 1;
-            button12.Text = "26";
-            button12.UseVisualStyleBackColor = false;
+            btnBidNum26.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum26.AutoSize = true;
+            btnBidNum26.BackColor = Color.Black;
+            btnBidNum26.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum26.ForeColor = Color.White;
+            btnBidNum26.Location = new Point(588, 91);
+            btnBidNum26.Name = "btnBidNum26";
+            btnBidNum26.Size = new Size(59, 82);
+            btnBidNum26.TabIndex = 1;
+            btnBidNum26.Text = "26";
+            btnBidNum26.UseVisualStyleBackColor = false;
             // 
-            // button13
+            // btnBidNum29
             // 
-            button13.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button13.AutoSize = true;
-            button13.BackColor = Color.Black;
-            button13.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button13.ForeColor = Color.White;
-            button13.Location = new Point(653, 91);
-            button13.Name = "button13";
-            button13.Size = new Size(59, 82);
-            button13.TabIndex = 1;
-            button13.Text = "29";
-            button13.UseVisualStyleBackColor = false;
+            btnBidNum29.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum29.AutoSize = true;
+            btnBidNum29.BackColor = Color.Black;
+            btnBidNum29.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum29.ForeColor = Color.White;
+            btnBidNum29.Location = new Point(653, 91);
+            btnBidNum29.Name = "btnBidNum29";
+            btnBidNum29.Size = new Size(59, 82);
+            btnBidNum29.TabIndex = 1;
+            btnBidNum29.Text = "29";
+            btnBidNum29.UseVisualStyleBackColor = false;
             // 
-            // button41
+            // btnBidNum28
             // 
-            button41.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button41.AutoSize = true;
-            button41.BackColor = Color.Black;
-            button41.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button41.ForeColor = Color.White;
-            button41.Location = new Point(653, 179);
-            button41.Name = "button41";
-            button41.Size = new Size(59, 82);
-            button41.TabIndex = 1;
-            button41.Text = "28";
-            button41.UseVisualStyleBackColor = false;
+            btnBidNum28.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum28.AutoSize = true;
+            btnBidNum28.BackColor = Color.Black;
+            btnBidNum28.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum28.ForeColor = Color.White;
+            btnBidNum28.Location = new Point(653, 179);
+            btnBidNum28.Name = "btnBidNum28";
+            btnBidNum28.Size = new Size(59, 82);
+            btnBidNum28.TabIndex = 1;
+            btnBidNum28.Text = "28";
+            btnBidNum28.UseVisualStyleBackColor = false;
             // 
-            // button42
+            // btnBidNum31
             // 
-            button42.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button42.AutoSize = true;
-            button42.BackColor = Color.Black;
-            button42.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button42.ForeColor = Color.White;
-            button42.Location = new Point(718, 179);
-            button42.Name = "button42";
-            button42.Size = new Size(59, 82);
-            button42.TabIndex = 1;
-            button42.Text = "31";
-            button42.UseVisualStyleBackColor = false;
+            btnBidNum31.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum31.AutoSize = true;
+            btnBidNum31.BackColor = Color.Black;
+            btnBidNum31.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum31.ForeColor = Color.White;
+            btnBidNum31.Location = new Point(718, 179);
+            btnBidNum31.Name = "btnBidNum31";
+            btnBidNum31.Size = new Size(59, 82);
+            btnBidNum31.TabIndex = 1;
+            btnBidNum31.Text = "31";
+            btnBidNum31.UseVisualStyleBackColor = false;
             // 
-            // button43
+            // btnBidNum35
             // 
-            button43.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button43.AutoSize = true;
-            button43.BackColor = Color.Black;
-            button43.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button43.ForeColor = Color.White;
-            button43.Location = new Point(783, 91);
-            button43.Name = "button43";
-            button43.Size = new Size(59, 82);
-            button43.TabIndex = 1;
-            button43.Text = "35";
-            button43.UseVisualStyleBackColor = false;
+            btnBidNum35.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum35.AutoSize = true;
+            btnBidNum35.BackColor = Color.Black;
+            btnBidNum35.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum35.ForeColor = Color.White;
+            btnBidNum35.Location = new Point(783, 91);
+            btnBidNum35.Name = "btnBidNum35";
+            btnBidNum35.Size = new Size(59, 82);
+            btnBidNum35.TabIndex = 1;
+            btnBidNum35.Text = "35";
+            btnBidNum35.UseVisualStyleBackColor = false;
             // 
-            // button44
+            // btnBidEven
             // 
-            button44.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button44.AutoSize = true;
-            button44.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button44, 2);
-            button44.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button44.ForeColor = Color.White;
-            button44.Location = new Point(198, 355);
-            button44.Name = "button44";
-            button44.Size = new Size(124, 82);
-            button44.TabIndex = 1;
-            button44.Text = "EVEN";
-            button44.UseVisualStyleBackColor = false;
+            btnBidEven.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidEven.AutoSize = true;
+            btnBidEven.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBidEven, 2);
+            btnBidEven.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidEven.ForeColor = Color.White;
+            btnBidEven.Location = new Point(198, 355);
+            btnBidEven.Name = "btnBidEven";
+            btnBidEven.Size = new Size(124, 82);
+            btnBidEven.TabIndex = 1;
+            btnBidEven.Text = "EVEN";
+            btnBidEven.UseVisualStyleBackColor = false;
             // 
-            // button45
+            // btnBidBlack
             // 
-            button45.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button45.AutoSize = true;
-            button45.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button45, 2);
-            button45.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button45.ForeColor = Color.Black;
-            button45.Location = new Point(458, 355);
-            button45.Name = "button45";
-            button45.Size = new Size(124, 82);
-            button45.TabIndex = 1;
-            button45.Text = "BLACK";
-            button45.UseVisualStyleBackColor = false;
+            btnBidBlack.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidBlack.AutoSize = true;
+            btnBidBlack.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBidBlack, 2);
+            btnBidBlack.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidBlack.ForeColor = Color.Black;
+            btnBidBlack.Location = new Point(458, 355);
+            btnBidBlack.Name = "btnBidBlack";
+            btnBidBlack.Size = new Size(124, 82);
+            btnBidBlack.TabIndex = 1;
+            btnBidBlack.Text = "BLACK";
+            btnBidBlack.UseVisualStyleBackColor = false;
             // 
-            // button46
+            // btnBidHigh
             // 
-            button46.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button46.AutoSize = true;
-            button46.BackColor = Color.DimGray;
-            tableLayoutPanel2.SetColumnSpan(button46, 2);
-            button46.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
-            button46.ForeColor = Color.White;
-            button46.Location = new Point(718, 355);
-            button46.Name = "button46";
-            button46.Size = new Size(124, 82);
-            button46.TabIndex = 1;
-            button46.Text = "19 to 36";
-            button46.UseVisualStyleBackColor = false;
+            btnBidHigh.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidHigh.AutoSize = true;
+            btnBidHigh.BackColor = Color.DimGray;
+            tlpBidGrid.SetColumnSpan(btnBidHigh, 2);
+            btnBidHigh.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidHigh.ForeColor = Color.White;
+            btnBidHigh.Location = new Point(718, 355);
+            btnBidHigh.Name = "btnBidHigh";
+            btnBidHigh.Size = new Size(124, 82);
+            btnBidHigh.TabIndex = 1;
+            btnBidHigh.Text = "19 to 36";
+            btnBidHigh.UseVisualStyleBackColor = false;
             // 
-            // button47
+            // btnBidNum34
             // 
-            button47.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button47.AutoSize = true;
-            button47.BackColor = Color.DimGray;
-            button47.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
-            button47.ForeColor = Color.White;
-            button47.Location = new Point(848, 3);
-            button47.Name = "button47";
-            button47.Size = new Size(71, 82);
-            button47.TabIndex = 1;
-            button47.Text = "2 to 1";
-            button47.UseVisualStyleBackColor = false;
+            btnBidNum34.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBidNum34.AutoSize = true;
+            btnBidNum34.BackColor = Color.Red;
+            btnBidNum34.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            btnBidNum34.ForeColor = Color.White;
+            btnBidNum34.Location = new Point(783, 179);
+            btnBidNum34.Name = "btnBidNum34";
+            btnBidNum34.Size = new Size(59, 82);
+            btnBidNum34.TabIndex = 1;
+            btnBidNum34.Text = "34";
+            btnBidNum34.UseVisualStyleBackColor = false;
             // 
-            // button48
+            // btnBid3rd2to1
             // 
-            button48.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button48.AutoSize = true;
-            button48.BackColor = Color.DimGray;
-            button48.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
-            button48.ForeColor = Color.White;
-            button48.Location = new Point(848, 91);
-            button48.Name = "button48";
-            button48.Size = new Size(71, 82);
-            button48.TabIndex = 1;
-            button48.Text = "2 to 1";
-            button48.UseVisualStyleBackColor = false;
+            btnBid3rd2to1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBid3rd2to1.AutoSize = true;
+            btnBid3rd2to1.BackColor = Color.DimGray;
+            btnBid3rd2to1.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            btnBid3rd2to1.ForeColor = Color.White;
+            btnBid3rd2to1.Location = new Point(848, 3);
+            btnBid3rd2to1.Name = "btnBid3rd2to1";
+            btnBid3rd2to1.Size = new Size(71, 82);
+            btnBid3rd2to1.TabIndex = 1;
+            btnBid3rd2to1.Text = "2 to 1";
+            btnBid3rd2to1.UseVisualStyleBackColor = false;
             // 
-            // button49
+            // btnBid2nd2to1
             // 
-            button49.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            button49.AutoSize = true;
-            button49.BackColor = Color.DimGray;
-            button49.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
-            button49.ForeColor = Color.White;
-            button49.Location = new Point(848, 179);
-            button49.Name = "button49";
-            button49.Size = new Size(71, 82);
-            button49.TabIndex = 1;
-            button49.Text = "2 to 1";
-            button49.UseVisualStyleBackColor = false;
+            btnBid2nd2to1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBid2nd2to1.AutoSize = true;
+            btnBid2nd2to1.BackColor = Color.DimGray;
+            btnBid2nd2to1.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            btnBid2nd2to1.ForeColor = Color.White;
+            btnBid2nd2to1.Location = new Point(848, 91);
+            btnBid2nd2to1.Name = "btnBid2nd2to1";
+            btnBid2nd2to1.Size = new Size(71, 82);
+            btnBid2nd2to1.TabIndex = 1;
+            btnBid2nd2to1.Text = "2 to 1";
+            btnBid2nd2to1.UseVisualStyleBackColor = false;
+            // 
+            // btnBid1st2to1
+            // 
+            btnBid1st2to1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnBid1st2to1.AutoSize = true;
+            btnBid1st2to1.BackColor = Color.DimGray;
+            btnBid1st2to1.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            btnBid1st2to1.ForeColor = Color.White;
+            btnBid1st2to1.Location = new Point(848, 179);
+            btnBid1st2to1.Name = "btnBid1st2to1";
+            btnBid1st2to1.Size = new Size(71, 82);
+            btnBid1st2to1.TabIndex = 1;
+            btnBid1st2to1.Text = "2 to 1";
+            btnBid1st2to1.UseVisualStyleBackColor = false;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Location = new Point(3, 3);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(226, 185);
+            pictureBox1.TabIndex = 1;
+            pictureBox1.TabStop = false;
+            // 
+            // panel1
+            // 
+            panel1.Controls.Add(nudCurrentBid);
+            panel1.Controls.Add(rtbCurrentBids);
+            panel1.Controls.Add(button2);
+            panel1.Controls.Add(btnSetBid);
+            panel1.Controls.Add(label2);
+            panel1.Controls.Add(lblSelectedBid);
+            panel1.Controls.Add(label1);
+            panel1.Location = new Point(235, 3);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(922, 185);
+            panel1.TabIndex = 2;
+            // 
+            // nudCurrentBid
+            // 
+            nudCurrentBid.Enabled = false;
+            nudCurrentBid.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            nudCurrentBid.Increment = new decimal(new int[] { 50, 0, 0, 0 });
+            nudCurrentBid.Location = new Point(183, 84);
+            nudCurrentBid.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            nudCurrentBid.Minimum = new decimal(new int[] { 150, 0, 0, 0 });
+            nudCurrentBid.Name = "nudCurrentBid";
+            nudCurrentBid.Size = new Size(139, 36);
+            nudCurrentBid.TabIndex = 3;
+            nudCurrentBid.TextAlign = HorizontalAlignment.Right;
+            nudCurrentBid.Value = new decimal(new int[] { 150, 0, 0, 0 });
+            // 
+            // rtbCurrentBids
+            // 
+            rtbCurrentBids.Location = new Point(458, 3);
+            rtbCurrentBids.Name = "rtbCurrentBids";
+            rtbCurrentBids.Size = new Size(461, 179);
+            rtbCurrentBids.TabIndex = 2;
+            rtbCurrentBids.Text = "";
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.Green;
+            button2.Enabled = false;
+            button2.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(10, 133);
+            button2.Margin = new Padding(10);
+            button2.Name = "button2";
+            button2.Size = new Size(442, 45);
+            button2.TabIndex = 1;
+            button2.Text = "ROLL THE WHEEL!";
+            button2.UseVisualStyleBackColor = false;
+            // 
+            // btnSetBid
+            // 
+            btnSetBid.BackColor = Color.DimGray;
+            btnSetBid.Enabled = false;
+            btnSetBid.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            btnSetBid.ForeColor = Color.White;
+            btnSetBid.Location = new Point(328, 80);
+            btnSetBid.Name = "btnSetBid";
+            btnSetBid.Size = new Size(124, 42);
+            btnSetBid.TabIndex = 1;
+            btnSetBid.Text = "SET BID";
+            btnSetBid.UseVisualStyleBackColor = false;
+            // 
+            // label2
+            // 
+            label2.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            label2.Location = new Point(118, 22);
+            label2.Name = "label2";
+            label2.Size = new Size(334, 30);
+            label2.TabIndex = 0;
+            label2.Text = "####### HUF";
+            label2.TextAlign = ContentAlignment.MiddleRight;
+            // 
+            // lblSelectedBid
+            // 
+            lblSelectedBid.BackColor = Color.White;
+            lblSelectedBid.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            lblSelectedBid.ForeColor = Color.DarkGray;
+            lblSelectedBid.Location = new Point(10, 80);
+            lblSelectedBid.Margin = new Padding(10);
+            lblSelectedBid.Name = "lblSelectedBid";
+            lblSelectedBid.Size = new Size(160, 42);
+            lblSelectedBid.TabIndex = 0;
+            lblSelectedBid.Text = "no selection";
+            lblSelectedBid.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            label1.Location = new Point(10, 22);
+            label1.Margin = new Padding(10);
+            label1.Name = "label1";
+            label1.Size = new Size(95, 30);
+            label1.TabIndex = 0;
+            label1.Text = "CREDIT:";
             // 
             // FrmRoulette
             // 
@@ -892,27 +1000,30 @@
             Name = "FrmRoulette";
             Text = "Form1";
             tableLayoutPanel1.ResumeLayout(false);
-            tableLayoutPanel2.ResumeLayout(false);
-            tableLayoutPanel2.PerformLayout();
+            tlpBidGrid.ResumeLayout(false);
+            tlpBidGrid.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)nudCurrentBid).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
 
         private TableLayoutPanel tableLayoutPanel1;
-        private TableLayoutPanel tableLayoutPanel2;
+        private TableLayoutPanel tlpBidGrid;
         private Button btnBidNum03;
         private Button btnBidNum06;
         private Button btnBidNum09;
-        private Button button6;
+        private Button btnBidNum13;
         private Button btnBidNum00;
-        private Button button14;
-        private Button button15;
-        private Button button16;
-        private Button button17;
-        private Button button18;
-        private Button button19;
+        private Button btnBid1st12;
+        private Button btnBidLow;
+        private Button btnBid2nd12;
+        private Button btnBidRed;
+        private Button btnBid3rd12;
+        private Button btnBidOdd;
         private PictureBox pictureBox1;
         private Button btnBidNum05;
         private Button btnBidNum01;
@@ -923,34 +1034,42 @@
         private Button btnBidNum10;
         private Button btnBidNum11;
         private Button btnBidNum12;
-        private Button button7;
-        private Button button8;
-        private Button button29;
-        private Button button30;
-        private Button button32;
-        private Button button9;
-        private Button button28;
-        private Button button31;
-        private Button button33;
-        private Button button34;
-        private Button button35;
-        private Button button36;
-        private Button button37;
-        private Button button38;
-        private Button button39;
-        private Button button40;
-        private Button button10;
-        private Button button11;
-        private Button button12;
-        private Button button13;
-        private Button button41;
-        private Button button42;
-        private Button button43;
-        private Button button44;
-        private Button button45;
-        private Button button46;
-        private Button button47;
-        private Button button48;
-        private Button button49;
+        private Button btnBidNum15;
+        private Button btnBidNum17;
+        private Button btnBidNum14;
+        private Button btnBidNum18;
+        private Button btnBidNum16;
+        private Button btnBidNum21;
+        private Button btnBidNum20;
+        private Button btnBidNum19;
+        private Button btnBidNum22;
+        private Button btnBidNum23;
+        private Button btnBidNum24;
+        private Button btnBidNum27;
+        private Button btnBidNum30;
+        private Button btnBidNum36;
+        private Button btnBidNum33;
+        private Button btnBidNum32;
+        private Button btnBidNum34;
+        private Button btnBidNum25;
+        private Button btnBidNum26;
+        private Button btnBidNum29;
+        private Button btnBidNum28;
+        private Button btnBidNum31;
+        private Button btnBidNum35;
+        private Button btnBidEven;
+        private Button btnBidBlack;
+        private Button btnBidHigh;
+        private Button btnBid3rd2to1;
+        private Button btnBid2nd2to1;
+        private Button btnBid1st2to1;
+        private Panel panel1;
+        private Label label2;
+        private Label label1;
+        private RichTextBox rtbCurrentBids;
+        private Button btnSetBid;
+        private NumericUpDown nudCurrentBid;
+        private Label lblSelectedBid;
+        private Button button2;
     }
 }
